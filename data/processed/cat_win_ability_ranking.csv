@@ -1,0 +1,3 @@
+og_desc_num_installs_index,category,num_apps,total_installs,median_installs,p75_installs,percent_of_app_is_0-90d,percentage_top_tier,demand_score,competition_score,freshness_score,quality_score,winability_score,winability_rank
+5,SOCIAL,238,5487862902.0,100000.0,5000000.0,57.56302521008403,31.68,1.0,0.0,1.0,1.0,0.75,1
+7,VIDEO_PLAYERS,164,3931902720.0,1000000.0,10000000.0,50.609756097560975,21.48,0.5,0.5,0.5,0.5,0.5,2

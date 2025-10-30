@@ -1,0 +1,11 @@
+metric,count
+rows_total_after_cleaning,9638
+null_rating,1458
+null_reviews,0
+null_installs,0
+null_price,0
+null_size_mb,1226
+null_last_updated,0
+negative_price,0
+negative_size_mb,0
+"ratings_outside_[1,5]_remaining",0

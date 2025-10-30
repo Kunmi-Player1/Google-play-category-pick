@@ -1,37 +1,32 @@
-# ---- Python bytecode / caches ----
+.DS_Store
+Thumbs.db
 __pycache__/
 *.py[cod]
 *.pyo
-
-# ---- Virtual environments ----
+*.pyd
 .venv/
 venv/
+ENV/
 env/
-
-# ---- Jupyter Notebook noise ----
-.ipynb_checkpoints/
-
-# ---- OS cruft ----
-.DS_Store
-Thumbs.db
-
-# ---- Editors/IDEs ----
+*.egg-info/
+dist/
+build/
 .vscode/
 .idea/
-
-# ---- Data & artifacts (keep structure with .gitkeep) ----
-data/processed/*
-!data/processed/.gitkeep
-
-reports/figures/*
-!reports/figures/.gitkeep
-
-saved_models/*
-!saved_models/.gitkeep
-
-# ---- Logs (if you decide to keep your logs folder) ----
-logs/*
-!logs/.gitkeep
-
-# ---- Dotenv secrets (if you ever add them) ----
-.env
+*.sublime-project
+*.sublime-workspace
+*.log
+*.tmp
+*.bak
+data/raw/
+models/
+saved_models/
+*.h5
+*.pt
+*.ckpt
+!README.md
+!src/
+!reports/figures/
+!reports/figures/*.svg
+!reports/figures/*.png
+!reports/
